@@ -63,10 +63,6 @@ I enjoy understanding how systems really work, from packets moving across a netw
 ## 📫 Get in touch
 
 - 📧 Email: [dgkhiem2005@gmail.com](mailto:dgkhiem2005@gmail.com)
-- 💼 LinkedIn: [your LinkedIn URL here](https://www.linkedin.com/in/your-linkedin-id)
-
-<div align="center">
-
-*Always happy to learn from experienced engineers. Feel free to reach out!*
+- 💼 LinkedIn: [URL here](https://www.linkedin.com/in/your-linkedin-id)
 
 </div>
