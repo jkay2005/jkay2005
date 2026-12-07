@@ -25,6 +25,7 @@ I enjoy understanding how systems really work, from packets moving across a netw
 | [**DevSecOps Monorepo**](https://github.com/jkay2005/devsecops-monorepo) | Multi-platform news system (Android, React, Node.js) on Azure AKS, provisioned with Terraform and delivered through secure GitHub Actions pipelines (passwordless OIDC, Snyk, SonarCloud, Trivy, Checkov), ArgoCD GitOps and Prometheus, Loki and Grafana monitoring. | Azure, Terraform, Kubernetes, GitHub Actions, ArgoCD |
 | [**Distributed Storage with Ceph**](https://github.com/jkay2005/Distributed_Storage) | Manually deployed a 3-node Ceph Octopus cluster (block, file and S3-compatible storage) with separate public and cluster networks; HAProxy and Keepalived moved a virtual IP to a backup gateway in under 1 second in tests, plus node-crash and gateway-failure tests. | Ceph, Linux, HAProxy, Keepalived |
 | [**QoS-Aware Video Routing**](https://github.com/jkay2005/NT549-QOS-Aware-Routing-Video) | Deep Q-Network agent (PyTorch) that reroutes video traffic through a Ryu controller with OpenFlow 1.3 to improve video quality under congestion. | Python, PyTorch, SDN, Mininet |
+| [**Asterisk IP-PBX System**](https://github.com/jkay2005/asterisk-ip-pbx-project) | Deployed a dual FreePBX 16 / Asterisk 18 VoIP lab on VMware with PJSIP & IAX2 extensions, inter-PBX trunking, IVR, Ring Groups, Conference Bridge and Voicemail; captured and analyzed SIP/SDP/RTP signaling in Wireshark (`0%` packet loss across 4 bidirectional RTP streams). | Asterisk, FreePBX, SIP, RTP, Wireshark |
 
 <!-- Tip: add one measurable result per project (e.g. build time, failover time, improvement vs baseline) once you have the numbers. -->
 
@@ -50,6 +51,8 @@ I enjoy understanding how systems really work, from packets moving across a netw
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat-square&logo=ubuntu&logoColor=white)
 ![HAProxy](https://img.shields.io/badge/HAProxy-106DA9?style=flat-square&logo=haproxy&logoColor=white)
 ![Ceph](https://img.shields.io/badge/Ceph-EF5C55?style=flat-square&logo=ceph&logoColor=white)
+![Asterisk](https://img.shields.io/badge/Asterisk-FF7A00?style=flat-square&logo=asterisk&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
 
 **Programming**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -64,5 +67,3 @@ I enjoy understanding how systems really work, from packets moving across a netw
 
 - 📧 Email: [dgkhiem2005@gmail.com](mailto:dgkhiem2005@gmail.com)
 - 💼 LinkedIn: [URL here](https://www.linkedin.com/in/your-linkedin-id)
-
-</div>
