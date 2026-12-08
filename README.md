@@ -4,7 +4,6 @@
 
 **Final-year Computer Networking student at UIT (VNU-HCM) · Cloud, DevOps & Network enthusiast**
 
-![AWS Certified Solutions Architect - Associate](https://img.shields.io/badge/AWS-Certified%20Solutions%20Architect%20Associate-FF9900?style=flat-square&logo=amazonaws&logoColor=white)
 
 </div>
 
